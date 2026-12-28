@@ -116,10 +116,12 @@
   `84e21ca` 運用メモ）を `git push`（`a15f1f5..84e21ca`）
   - 公開URLで反映を確認済み（「2027年（令和9年）1月の行事」の見出し、
     `mochitsuki-2027-01.jpg`・`shinnenkai-2027-01.jpg` が配信されている）
-- **Search Consoleのインデックス登録リクエストは未実施**。Claude in Chrome が未接続
-  （「Claude in Chrome is not connected」）で操作できなかった。Chromeを起動して拡張に
-  サインインしてから、トップページ `https://tetsuyamashiki.github.io/ojana-jichikai/` で
-  「インデックス登録をリクエスト」を行うこと
+- **Search Consoleでトップページ `https://tetsuyamashiki.github.io/ojana-jichikai/` の
+  「インデックス登録をリクエスト」を実施済み**（「インデックス登録をリクエスト済み」の表示を確認）。
+  最初はClaude in Chromeが未接続で実行できず、ユーザーにChromeを起動してもらってから実施した
+  - **手順メモ**: `.../search-console/inspect?resource_id=...&id=...` の形のURLを直接開くと
+    404になる。`https://search.google.com/search-console?resource_id=<サイトURL>` でプロパティを
+    開き、上部の「URL検査」窓にURLを貼って Enter → 右の「インデックス登録をリクエスト」を押す
 - **ユンタクは12月号（vol.8）のまま**。12/28までに差し替える予定だったが原稿が届かなかったため、
   今回のpushには含まれていない。届き次第、差し替えてpushする
 - だより本文も12月号のまま（1月号は1/12(火)の班長会の後に完成・公開予定）
